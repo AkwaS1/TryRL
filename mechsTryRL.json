@@ -1,0 +1,44 @@
+{
+    "mechs": [
+        {
+            "id": 1,
+            "name": "front-flip",
+            "gif_url": "https://media1.tenor.com/m/wNrTXxxYY_4AAAAC/1-one.gif"
+        },
+        {
+            "id": 2,
+            "name": "power-shot",
+            "gif_url": "https://media1.tenor.com/m/hJqbrpNjlu4AAAAC/2-two.gif"
+        },
+        {
+            "id": 3,
+            "name": "basic-aerial",
+            "gif_url": "https://media1.tenor.com/m/BvPcEq4XI-EAAAAC/3-number-3.gif"
+        },
+        {
+            "id": 4,
+            "name": "half-flip",
+            "gif_url": "https://media1.tenor.com/m/XUu7jjo_P7MAAAAC/number-4-neon.gif"
+        },
+        {
+            "id": 5,
+            "name": "fast-aerial",
+            "gif_url": "https://media1.tenor.com/m/3758yME8vZAAAAAC/number-5-neon.gif"
+        },
+        {
+            "id": 6,
+            "name": "wave-dash",
+            "gif_url": "https://media1.tenor.com/m/SjNip6dnywIAAAAC/number-6-neon.gif"
+        },
+        {
+            "id": 7,
+            "name": "speed-flip",
+            "gif_url": "https://media1.tenor.com/m/ZZh1hJl4KPIAAAAC/number-7.gif"
+        },
+        {
+            "id": 8,
+            "name": "flip-reset",
+            "gif_url": "https://media1.tenor.com/m/005StcP1d9EAAAAC/number-8.gif"
+        }
+    ]
+}
