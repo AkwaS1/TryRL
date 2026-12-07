@@ -2,51 +2,129 @@
     "mechs": [
         {
             "id": 1,
-            "name": "front-flip",
-            "gif_url": "https://media1.tenor.com/m/wNrTXxxYY_4AAAAC/1-one.gif"
-
+            "name": "Ball Cam",
+            "gif_url": "https://media1.tenor.com/m/wNrTXxxYY_4AAAAC/1-one.gif",
+            "rank": "bronze"
         },
         {
             "id": 2,
-            "name": "power-shot",
-            "gif_url": "https://media1.tenor.com/m/hJqbrpNjlu4AAAAC/2-two.gif"
-
+            "name": "Front Flip",
+            "gif_url": "https://media1.tenor.com/m/wNrTXxxYY_4AAAAC/1-one.gif",
+            "rank": "bronze"
         },
         {
             "id": 3,
-            "name": "half-flip",
-            "gif_url": "https://media1.tenor.com/m/BvPcEq4XI-EAAAAC/3-number-3.gif"
-
+            "name": "Double Jump",
+            "gif_url": "https://media1.tenor.com/m/wNrTXxxYY_4AAAAC/1-one.gif",
+            "rank": "bronze"
         },
         {
             "id": 4,
-            "name": "fast-aerial",
-            "gif_url": "https://media1.tenor.com/m/XUu7jjo_P7MAAAAC/number-4-neon.gif"
-
+            "name": "Power Shots",
+            "gif_url": "https://media1.tenor.com/m/hJqbrpNjlu4AAAAC/2-two.gif",
+            "rank": "silver"
         },
         {
             "id": 5,
-            "name": "speed-flip",
-            "gif_url": "https://media1.tenor.com/m/3758yME8vZAAAAAC/number-5-neon.gif"
-
+            "name": "Front Flips",
+            "gif_url": "https://media1.tenor.com/m/hJqbrpNjlu4AAAAC/2-two.gif",
+            "rank": "silver"
         },
         {
             "id": 6,
-            "name": "air-dribble",
-            "gif_url": "https://media1.tenor.com/m/SjNip6dnywIAAAAC/number-6-neon.gif"
-
+            "name": "Low 50/50s",
+            "gif_url": "https://media1.tenor.com/m/hJqbrpNjlu4AAAAC/2-two.gif",
+            "rank": "silver"
         },
         {
             "id": 7,
-            "name": "flip-reset",
-            "gif_url": "https://media1.tenor.com/m/ZZh1hJl4KPIAAAAC/number-7.gif"
-
+            "name": "Half-Flip",
+            "gif_url": "https://media1.tenor.com/m/BvPcEq4XI-EAAAAC/3-number-3.gif",
+            "rank": "gold"
         },
         {
             "id": 8,
-            "name": "open-net",
-            "gif_url": "https://media1.tenor.com/m/005StcP1d9EAAAAC/number-8.gif"
-            
+            "name": "Basic Aerials",
+            "gif_url": "https://media1.tenor.com/m/BvPcEq4XI-EAAAAC/3-number-3.gif",
+            "rank": "gold"
+        },
+        {
+            "id": 9,
+            "name": "Powerslide",
+            "gif_url": "https://media1.tenor.com/m/BvPcEq4XI-EAAAAC/3-number-3.gif",
+            "rank": "gold"
+        },
+        {
+            "id": 10,
+            "name": "Fast Aerial",
+            "gif_url": "https://media1.tenor.com/m/XUu7jjo_P7MAAAAC/number-4-neon.gif",
+            "rank": "platinum"
+        },
+        {
+            "id": 11,
+            "name": "Shadow Defense",
+            "gif_url": "https://media1.tenor.com/m/XUu7jjo_P7MAAAAC/number-4-neon.gif",
+            "rank": "platinum"
+        },
+        {
+            "id": 12,
+            "name": "Ground Dribble",
+            "gif_url": "https://media1.tenor.com/m/XUu7jjo_P7MAAAAC/number-4-neon.gif",
+            "rank": "platinum"
+        },
+        {
+            "id": 13,
+            "name": "Wave Dash",
+            "gif_url": "https://media1.tenor.com/m/3758yME8vZAAAAAC/number-5-neon.gif",
+            "rank": "diamond"
+        },
+        {
+            "id": 14,
+            "name": "Wall Dash",
+            "gif_url": "https://media1.tenor.com/m/3758yME8vZAAAAAC/number-5-neon.gif",
+            "rank": "diamond"
+        },
+        {
+            "id": 15,
+            "name": "Speed Flip",
+            "gif_url": "https://media1.tenor.com/m/3758yME8vZAAAAAC/number-5-neon.gif",
+            "rank": "diamond"
+        },
+        {
+            "id": 16,
+            "name": "Air Dribble",
+            "gif_url": "https://media1.tenor.com/m/SjNip6dnywIAAAAC/number-6-neon.gif",
+            "rank": "champion"
+        },
+        {
+            "id": 17,
+            "name": "Double Taps",
+            "gif_url": "https://media1.tenor.com/m/SjNip6dnywIAAAAC/number-6-neon.gif",
+            "rank": "champion"
+        },
+        {
+            "id": 18,
+            "name": "Ground to Air Dribble",
+            "gif_url": "https://media1.tenor.com/m/SjNip6dnywIAAAAC/number-6-neon.gif",
+            "rank": "champion"
+        },
+        {
+            "id": 19,
+            "name": "Directional Air Roll",
+            "gif_url": "https://media1.tenor.com/m/ZZh1hJl4KPIAAAAC/number-7.gif",
+            "rank": "grand_champion"
+        },
+        {
+            "id": 20,
+            "name": "Ceiling Shots",
+            "gif_url": "https://media1.tenor.com/m/ZZh1hJl4KPIAAAAC/number-7.gif",
+            "rank": "grand_champion"
+        },
+        {
+            "id": 21,
+            "name": "Flip Reset",
+            "gif_url": "https://media1.tenor.com/m/ZZh1hJl4KPIAAAAC/number-7.gif",
+            "rank": "grand_champion"
         }
     ]
 }
