@@ -4,147 +4,147 @@
             "id": 1,
             "name": "Ball Cam",
             "gif_url": "https://media1.tenor.com/m/wNrTXxxYY_4AAAAC/1-one.gif",
-            "rank": "bronze",
+            "rank": "Bronze",
             "description": "Default camera mode locked onto the ball. Essential for tracking the play and awareness so you never lose sight of the ball."
         },
         {
             "id": 2,
             "name": "Front Flip",
             "gif_url": "https://media1.tenor.com/m/wNrTXxxYY_4AAAAC/1-one.gif",
-            "rank": "bronze",
+            "rank": "Bronze",
             "description": "Basic forward dodge. Used to pick up speed and reach supersonic without wasting boost, or to add power to basic hits."
         },
         {
             "id": 3,
             "name": "Double Jump",
             "gif_url": "https://media1.tenor.com/m/wNrTXxxYY_4AAAAC/1-one.gif",
-            "rank": "bronze",
+            "rank": "Bronze",
             "description": "Two quick jump inputs in a row. Gives you instant height to challenge high balls or pop the ball up."
         },
         {
             "id": 4,
             "name": "Power Shots",
             "gif_url": "https://media1.tenor.com/m/hJqbrpNjlu4AAAAC/2-two.gif",
-            "rank": "silver",
+            "rank": "Silver",
             "description": "Flipping into the ball right after a bounce to generate massive speed. Used for booming clears and dangerous long-range shots."
         },
         {
             "id": 5,
             "name": "Front Flick",
             "gif_url": "https://media1.tenor.com/m/hJqbrpNjlu4AAAAC/2-two.gif",
-            "rank": "silver",
+            "rank": "Silver",
             "description": "Basic forward dodge into the ball while carrying it on your car to pop or flick it past an opponent. Good starter flick before learning angled or musty flicks."
         },
         {
             "id": 6,
             "name": "Low 50/50s",
             "gif_url": "https://media1.tenor.com/m/hJqbrpNjlu4AAAAC/2-two.gif",
-            "rank": "silver",
+            "rank": "Silver",
             "description": "Grounded challenges where you meet the opponent at the ball without flipping. Keeps you from overcommitting and getting scored on."
         },
         {
             "id": 7,
             "name": "Half-Flip",
             "gif_url": "https://media1.tenor.com/m/BvPcEq4XI-EAAAAC/3-number-3.gif",
-            "rank": "gold",
+            "rank": "Gold",
             "description": "Backflip cancel combined with air roll to turn 180 degrees instantly. The fastest way to recover and get back into rotation."
         },
         {
             "id": 8,
             "name": "Basic Aerials",
             "gif_url": "https://media1.tenor.com/m/BvPcEq4XI-EAAAAC/3-number-3.gif",
-            "rank": "gold",
+            "rank": "Gold",
             "description": "Jumping, tilting back, and boosting to hit mid-air balls. Lets you contest balls above crossbar height."
         },
         {
             "id": 9,
             "name": "Powerslide",
             "gif_url": "https://media1.tenor.com/m/BvPcEq4XI-EAAAAC/3-number-3.gif",
-            "rank": "gold",
+            "rank": "Gold",
             "description": "Holding drift when landing or making sharp cuts. Preserves your momentum so your recoveries stay smooth and fast."
         },
         {
             "id": 10,
             "name": "Fast Aerial",
             "gif_url": "https://media1.tenor.com/m/XUu7jjo_P7MAAAAC/number-4-neon.gif",
-            "rank": "platinum",
+            "rank": "Platinum",
             "description": "Boosting while jumping and tilting back, followed by a second jump. Gets you to high balls way faster to beat opponents to the challenge."
         },
         {
             "id": 11,
             "name": "Shadow Defense",
             "gif_url": "https://media1.tenor.com/m/XUu7jjo_P7MAAAAC/number-4-neon.gif",
-            "rank": "platinum",
+            "rank": "Platinum",
             "description": "Mirroring the attacker's speed and angle while retreating toward your net. Buys time for teammates and forces awkward shots."
         },
         {
             "id": 12,
             "name": "Ground Dribble",
             "gif_url": "https://media1.tenor.com/m/XUu7jjo_P7MAAAAC/number-4-neon.gif",
-            "rank": "platinum",
+            "rank": "Platinum",
             "description": "Carrying the ball on top of your car's roof. Gives you close control to outplay defenders with cuts or flicks."
         },
         {
             "id": 13,
             "name": "Wave Dash",
             "gif_url": "https://media1.tenor.com/m/3758yME8vZAAAAAC/number-5-neon.gif",
-            "rank": "diamond",
+            "rank": "Diamond",
             "description": "Dodging into the ground right as your back wheels touch down. Gives a free burst of speed off walls and recoveries without using boost."
         },
         {
             "id": 14,
             "name": "Wall Dash",
             "gif_url": "https://media1.tenor.com/m/3758yME8vZAAAAAC/number-5-neon.gif",
-            "rank": "diamond",
+            "rank": "Diamond",
             "description": "Chaining rapid wave dashes along the side wall. Lets you reach supersonic on walls almost instantly while saving boost."
         },
         {
             "id": 15,
             "name": "Speed Flip",
             "gif_url": "https://media1.tenor.com/m/3758yME8vZAAAAAC/number-5-neon.gif",
-            "rank": "diamond",
+            "rank": "Diamond",
             "description": "Diagonal flip cancel while boosting the whole way through. The fastest kickoff and movement mechanic in the game."
         },
         {
             "id": 16,
             "name": "Air Dribble",
             "gif_url": "https://media1.tenor.com/m/SjNip6dnywIAAAAC/number-6-neon.gif",
-            "rank": "champion",
+            "rank": "Champion",
             "description": "Matching the ball's speed in midair to carry it with soft touches toward the net. Forces defenders into awkward aerial saves."
         },
         {
             "id": 17,
             "name": "Double Taps",
             "gif_url": "https://media1.tenor.com/m/SjNip6dnywIAAAAC/number-6-neon.gif",
-            "rank": "champion",
+            "rank": "Champion",
             "description": "Aerialing the ball into the backboard and reading the rebound to score. Unblockable if defenders only cover the goal line."
         },
         {
             "id": 18,
             "name": "Ground to Air Dribble",
             "gif_url": "https://media1.tenor.com/m/SjNip6dnywIAAAAC/number-6-neon.gif",
-            "rank": "champion",
+            "rank": "Champion",
             "description": "Popping the ball off your roof into a single-jump or double-jump air carry. Creates solo aerial plays from anywhere on the pitch."
         },
         {
             "id": 19,
             "name": "Directional Air Roll",
             "gif_url": "https://media1.tenor.com/m/ZZh1hJl4KPIAAAAC/number-7.gif",
-            "rank": "grand_champion",
+            "rank": "Grand champion",
             "description": "Using Air Roll Left or Right for continuous micro-adjustments in the air. Gives sharper shot placement and cleaner car control."
         },
         {
             "id": 20,
             "name": "Ceiling Shots",
             "gif_url": "https://media1.tenor.com/m/ZZh1hJl4KPIAAAAC/number-7.gif",
-            "rank": "grand_champion",
+            "rank": "Grand champion",
             "description": "Driving onto the ceiling and falling off with an unlimited flip timer. Lets you delay your shot and bait out defenders."
         },
         {
             "id": 21,
             "name": "Flip Reset",
             "gif_url": "https://media1.tenor.com/m/ZZh1hJl4KPIAAAAC/number-7.gif",
-            "rank": "grand_champion",
+            "rank": "Grand champion",
             "description": "Landing all four wheels on the ball in midair to get your flip back. Adds a sudden change of direction or extra power mid-play."
         }
     ]
